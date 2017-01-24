@@ -10,4 +10,4 @@ Currently a work in progress.
 
 [Open Issues](https://github.com/stu091/wow_keystone_tracker/issues)
 
-[Resources](https://github.com/stu091/wow_keystone_tracker/resources)
+[Resources](https://github.com/stu091/wow_keystone_tracker/Resources)
