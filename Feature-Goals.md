@@ -12,3 +12,4 @@
 * Export for discord integration
 * Social integration - 'I will do this key', 'Willing to carry'
 * Calendar integration to plan runs
+* Gather statistics on how often keys are 1-2-3 chested, dungeon popularity, etc.
